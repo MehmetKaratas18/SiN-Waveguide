@@ -1,0 +1,6 @@
+gdsfactory==9.2.2
+tidy3d
+matplotlib
+cspdk
+numpy
+kfactory
